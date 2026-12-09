@@ -1,0 +1,8 @@
+.DS_Store
+_c.tgz
+*.tgz
+_to_delete/
+.claude/
+.impeccable/
+_pginfo/
+pinegrow.json
